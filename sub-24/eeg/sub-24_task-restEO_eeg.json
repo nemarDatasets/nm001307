@@ -1,0 +1,20 @@
+{
+  "TaskName": "restEO",
+  "TaskDescription": "Task-irrelevant affective prosody perception under attentional load modulation (resting state eyes-open or Multiple Object Tracking / IAPS scenarios; Duville et al., 2023, Scientific Reports).",
+  "Manufacturer": "mBrainTrain",
+  "ManufacturersModelName": "Smarting mobi (24-channel semi-dry)",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 60,
+  "EEGReference": "CMS/DRL (mBrainTrain)",
+  "EEGGround": "n/a",
+  "EEGChannelCount": 24,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingDuration": 127.488,
+  "RecordingType": "continuous",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

@@ -1,0 +1,32 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier"
+  },
+  "age": {
+    "Description": "Participant age at recording",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant sex",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "laterality_quotient": {
+    "Description": "Edinburgh Handedness Inventory laterality quotient from upstream Handedness.xlsx"
+  },
+  "handedness": {
+    "Description": "Handedness category from upstream Handedness.xlsx"
+  },
+  "sampling_frequency_hz": {
+    "Description": "EEG sampling rate for this participant",
+    "Units": "Hz"
+  },
+  "eeg_channel_count": {
+    "Description": "Number of EEG channels recorded for this participant"
+  },
+  "recording_system": {
+    "Description": "EEG amplifier system (mBrainTrain Smarting mobi 24-ch at 500 Hz or g.tec g.USBamp 32-ch at 256 Hz)"
+  }
+}

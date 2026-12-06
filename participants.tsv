@@ -1,0 +1,32 @@
+participant_id	age	sex	laterality_quotient	handedness	sampling_frequency_hz	eeg_channel_count	recording_system
+sub-01	9	F	89.47	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-02	9	M	89.47	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-03	9	M	83.33	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-04	11	F	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-05	12	M	80.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-06	11	M	87.5	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-07	9	M	78.95	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-08	7	M	77.78	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-09	9	M	80.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-10	9	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-11	9	M	-70.0	Left Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-12	9	M	50.0	Ambiguous	500.0	24	mBrainTrain_Smarting_mobi
+sub-13	10	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-14	12	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-15	12	M	80.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-16	9	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-17	11	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-18	12	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-19	12	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-20	8	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-21	11	M	88.89	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-22	9	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-23	9	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-24	11	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-25	9	M	66.67	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-26	9	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-27	9	M	-100.0	Left Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-28	8	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-29	8	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-30	9	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
+sub-31	7	M	100.0	Right Handed	500.0	24	mBrainTrain_Smarting_mobi
