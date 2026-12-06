@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads: electroencephalographic and behavioural data",
+  "description": "This dataset contains 589 raw continuous scalp EEG recordings (about 14.3 hours) from 31 children aged 7-12 years who took part in an implicit emotional speech perception paradigm. Task-irrelevant affective prosody was presented under varying attentional loads, including an eyes-open resting state and Multiple Object Tracking / IAPS scenarios. The study examines how autistic traits shape neural responses to emotional prosody. Data are converted to BIDS BrainVision format from the original Mendeley Data deposit.",
+  "methods_description": "EEG was recorded with two systems depending on participant group: a 24-channel mBrainTrain Smarting mobi semi-dry system sampled at 500 Hz, and a 32-channel g.tec g.USBamp GAMMAcap3 system sampled at 256 Hz (ground AFz, left earlobe reference). Original OpenViBE GDF recordings were converted to BIDS BrainVision with MNE-Python and pybv, and stimulation codes were preserved in the events files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Duville, Mathilde Marie": {
       "orcid": "0000-0001-7309-3541"
@@ -9,6 +14,28 @@
     "Ibarra, David": {},
     "Alonso-Valerdi, Luz Maria": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    },
+    {
+      "term": "affective prosody"
+    },
+    {
+      "term": "attentional load"
+    },
+    {
+      "term": "children"
+    },
+    {
+      "term": "emotion perception"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/7zf99hxxc9.1",
@@ -36,14 +63,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Task-irrelevant affective prosody perception by children with high autistic traits",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.30 GB (1180 files)"
   ],
@@ -56,29 +80,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw scalp EEG recordings from 31 children (ages 7-12) performing an implicit emotional speech perception paradigm in which affective prosody was task-irrelevant. The recordings include an eyes-open resting state and Multiple Object Tracking / IAPS scenarios that varied attentional load, and were collected to examine how autistic traits shape neural responses. The dataset comprises 589 recordings (about 14.3 hours), converted from the original OpenViBE GDF files to BIDS BrainVision format.",
-  "methods_description": "EEG was acquired with two systems depending on participant group: a 24-channel mBrainTrain Smarting mobi semi-dry system at 500 Hz, and a 32-channel g.tec g.USBamp GAMMAcap3 system at 256 Hz (ground AFz, left earlobe reference). Original OpenViBE GDF 1.25 files were converted losslessly to BrainVision format, with all stimulation codes preserved in events files. Demographics and Edinburgh Handedness Inventory scores were taken from the upstream tables.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
-    },
-    {
-      "term": "affective prosody"
-    },
-    {
-      "term": "attentional load"
-    },
-    {
-      "term": "emotion perception"
-    },
-    {
-      "term": "children"
-    }
-  ],
-  "source_hash": "ce5fc24d28fdf2cf7dc6df8586837a8be0539ebf29bebfe00341a720e1e8e47d"
+  "source_hash": "12d60610a04002fa676379fe0243f67e921d9cee692adadce8da25e16c5c3968"
 }
