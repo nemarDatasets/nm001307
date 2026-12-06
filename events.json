@@ -1,5 +1,38 @@
 {
   "trial_type": {
-    "Description": "OpenViBE GDF stimulation event code preserved verbatim from the upstream .gdf event table."
+    "Description": "OpenViBE GDF stimulation event code preserved verbatim from the upstream .gdf event table.",
+    "Levels": {
+      "0": "OpenViBE GDF stimulation event code 0 preserved verbatim from the upstream .gdf event table",
+      "10": "OpenViBE GDF stimulation event code 10 preserved verbatim from the upstream .gdf event table",
+      "1010": "OpenViBE GDF stimulation event code 1010 preserved verbatim from the upstream .gdf event table",
+      "12": "OpenViBE GDF stimulation event code 12 preserved verbatim from the upstream .gdf event table",
+      "14": "OpenViBE GDF stimulation event code 14 preserved verbatim from the upstream .gdf event table",
+      "2": "OpenViBE GDF stimulation event code 2 preserved verbatim from the upstream .gdf event table",
+      "29": "OpenViBE GDF stimulation event code 29 preserved verbatim from the upstream .gdf event table",
+      "30": "OpenViBE GDF stimulation event code 30 preserved verbatim from the upstream .gdf event table",
+      "31": "OpenViBE GDF stimulation event code 31 preserved verbatim from the upstream .gdf event table",
+      "32769": "OpenViBE GDF stimulation event code 32769 preserved verbatim from the upstream .gdf event table",
+      "32770": "OpenViBE GDF stimulation event code 32770 preserved verbatim from the upstream .gdf event table",
+      "33024": "OpenViBE GDF stimulation event code 33024 preserved verbatim from the upstream .gdf event table",
+      "33026": "OpenViBE GDF stimulation event code 33026 preserved verbatim from the upstream .gdf event table",
+      "33028": "OpenViBE GDF stimulation event code 33028 preserved verbatim from the upstream .gdf event table",
+      "33030": "OpenViBE GDF stimulation event code 33030 preserved verbatim from the upstream .gdf event table",
+      "33032": "OpenViBE GDF stimulation event code 33032 preserved verbatim from the upstream .gdf event table",
+      "33034": "OpenViBE GDF stimulation event code 33034 preserved verbatim from the upstream .gdf event table",
+      "33036": "OpenViBE GDF stimulation event code 33036 preserved verbatim from the upstream .gdf event table",
+      "33038": "OpenViBE GDF stimulation event code 33038 preserved verbatim from the upstream .gdf event table",
+      "33040": "OpenViBE GDF stimulation event code 33040 preserved verbatim from the upstream .gdf event table",
+      "33042": "OpenViBE GDF stimulation event code 33042 preserved verbatim from the upstream .gdf event table",
+      "33044": "OpenViBE GDF stimulation event code 33044 preserved verbatim from the upstream .gdf event table",
+      "33046": "OpenViBE GDF stimulation event code 33046 preserved verbatim from the upstream .gdf event table",
+      "33048": "OpenViBE GDF stimulation event code 33048 preserved verbatim from the upstream .gdf event table",
+      "33050": "OpenViBE GDF stimulation event code 33050 preserved verbatim from the upstream .gdf event table",
+      "33052": "OpenViBE GDF stimulation event code 33052 preserved verbatim from the upstream .gdf event table",
+      "33054": "OpenViBE GDF stimulation event code 33054 preserved verbatim from the upstream .gdf event table",
+      "33281": "OpenViBE GDF stimulation event code 33281 preserved verbatim from the upstream .gdf event table",
+      "4": "OpenViBE GDF stimulation event code 4 preserved verbatim from the upstream .gdf event table",
+      "6": "OpenViBE GDF stimulation event code 6 preserved verbatim from the upstream .gdf event table",
+      "8": "OpenViBE GDF stimulation event code 8 preserved verbatim from the upstream .gdf event table"
+    }
   }
 }

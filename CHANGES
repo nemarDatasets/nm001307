@@ -1,2 +1,6 @@
+1.0.1 2026-12-06
+  - Updated dataset_description.json Name and README title to the exact DataCite 10.17632/7zf99hxxc9.1 title and documented behavioural spreadsheet scope and DataCite creator vs Mendeley contributor attribution.
+  - Replaced conversion wording in README and CHANGES with factual IEEE_FLOAT_32 BrainVision wording and added trial_type.Levels in events.json for all observed OpenViBE stimulation codes.
+
 1.0.0 2026-12-06
-  - Initial BIDS conversion of 589 raw OpenViBE GDF 1.25 recordings from 31 participants in Mendeley Data doi:10.17632/7zf99hxxc9.1 (Version 1) into lossless float32 BrainVision format (14.27 hours total, 16261 events).
+  - Initial BIDS conversion of 589 raw OpenViBE GDF 1.25 recordings from 31 participants in Mendeley Data doi:10.17632/7zf99hxxc9.1 (Version 1) into IEEE_FLOAT_32 BrainVision format (14.27 hours total, 16261 events).

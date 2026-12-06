@@ -1,5 +1,5 @@
 {
-  "Name": "Task-irrelevant affective prosody perception by children with high autistic traits",
+  "Name": "Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads: electroencephalographic and behavioural data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -26,5 +26,5 @@
   "EthicsApprovals": [
     "This study was conducted according to the guidelines of the Declaration of Helsinki and approved on November 30th, 2021, by the Ethics Committee of the School of Medicine of Tecnologico de Monterrey (register number within the National Committee of Bioethics CONBIOETICA 19 CEI 011-2016-10-17) under the following number: P000409-autismoEEG2020-CEIC-CR004."
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
