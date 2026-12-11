@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Task-irrelevant affective prosody perception by children with high autistic traits`.
+Automated signal quality and feasibility summary for `Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads (EEG subset)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

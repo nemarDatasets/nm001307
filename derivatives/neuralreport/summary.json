@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T16:56:07+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Task-irrelevant affective prosody perception by children with high autistic traits",
+  "dataset_title": "Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads (EEG subset)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

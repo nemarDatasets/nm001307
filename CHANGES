@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Metadata-only revision answering NEMAR review UID 222575: updated Name, README heading, .nemar/metadata.json title, and NeuralReport title to "Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads (EEG subset)" so the NEMAR title accurately describes the EEG subset rather than advertising separate behavioural/clinical spreadsheets.
+  - Retained the full original upstream source title ("Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads: electroencephalographic and behavioural data") and versioned DOI 10.17632/7zf99hxxc9.1 (Version 1) in the README Source Provenance citation and HowToAcknowledge, and made explicit in README that the separate behavioural and clinical spreadsheets (Age_Gender.xlsx, Handedness.xlsx, PartXX_ASRS.xlsx) remain upstream.
+  - Added .gitattributes so HTML, JSON, TSV, VHDR, VMRK, and Markdown/text metadata files stay in regular Git. No recordings changed.
+
 1.0.1 2026-12-06
   - Updated dataset_description.json Name and README title to the exact DataCite 10.17632/7zf99hxxc9.1 title and documented behavioural spreadsheet scope and DataCite creator vs Mendeley contributor attribution.
   - Replaced conversion wording in README and CHANGES with factual IEEE_FLOAT_32 BrainVision wording and added trial_type.Levels in events.json for all observed OpenViBE stimulation codes.
