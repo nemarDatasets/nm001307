@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads (EEG subset)",
-  "description": "This dataset contains the EEG subset of a study on task-irrelevant affective prosody perception in children aged 7-12 years with varying autistic traits, recorded under different attentional loads. It includes 589 raw continuous scalp EEG recordings from 31 children, OpenViBE task event markers, and participant demographic and handedness information. The paradigm combined an eyes-open resting state with Multiple Object Tracking and IAPS scenarios while emotional speech was presented implicitly. Data were converted to BIDS BrainVision format from the original Mendeley Data deposit.",
-  "methods_description": "EEG was recorded with two systems depending on participant group: a 24-channel mBrainTrain Smarting mobi semi-dry system at 500 Hz, and a 32-channel g.tec g.USBamp GAMMAcap3 system at 256 Hz (ground AFz, left earlobe reference). Original OpenViBE GDF recordings were converted to BIDS BrainVision format using MNE-Python and pybv, and stimulation codes were preserved in events files.",
+  "description": "This dataset contains the EEG subset of a study on task-irrelevant affective prosody perception in children aged 7-12 years with high autistic traits. It includes 589 raw continuous scalp EEG recordings from 31 children (about 14.3 hours), OpenViBE task event markers, and demographic and handedness information. Children performed an implicit emotional speech perception paradigm under varying attentional loads, including eyes-open rest and Multiple Object Tracking / IAPS scenarios. The data were converted to BIDS BrainVision format from the original Mendeley Data deposit.",
+  "methods_description": "Recordings were acquired with either a 24-channel mBrainTrain Smarting mobi semi-dry system (500 Hz) or a 32-channel g.tec g.USBamp GAMMAcap3 system (256 Hz, ground AFz, left earlobe reference). Original OpenViBE GDF 1.25 files were converted to BIDS BrainVision format using MNE-Python and pybv, with stimulation codes preserved in the events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,7 +36,7 @@
       "term": "emotion perception"
     },
     {
-      "term": "Multiple Object Tracking"
+      "term": "neuronal oscillations"
     }
   ],
   "related_identifiers": [
@@ -48,7 +48,7 @@
     {
       "identifier": "10.1038/s41598-023-35013-x",
       "identifier_type": "DOI",
-      "relation_type": "IsSupplementTo"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.dib.2023.109057",
@@ -84,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "008e3be8a380d02bbbf68ed2526505891a3255c747181d7ef9791a440563911d"
+  "source_hash": "d941998ce45fdb8276cb3f29aeda97b4fb54427ceb404053e6ae2f8a14fd13be"
 }
