@@ -1,0 +1,28 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001307-blue)](https://doi.org/10.82901/nemar.nm001307)
+
+# Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads (EEG subset)
+
+## Overview
+This BIDS dataset contains the **EEG subset** of the Mendeley Data release *Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads: electroencephalographic and behavioural data* (`doi:10.17632/7zf99hxxc9.1`, Version 1, `CC-BY-4.0`): 589 raw continuous scalp EEG recordings (14.27 hours total), OpenViBE task event markers (`*_events.tsv`, 16,261 events across 558 task runs), and a participant demographic/handedness summary (`participants.tsv`) from 31 children (ages 7-12 years) participating in an implicit emotional speech perception paradigm under varying attentional loads (eyes-open resting state plus Multiple Object Tracking / IAPS scenarios). The separate upstream behavioural and clinical spreadsheets (`Age_Gender.xlsx`, `Handedness.xlsx`, and `PartXX_ASRS.xlsx` clinical Autism Spectrum Rating Scales workbooks) are not included in this NEMAR deposit and remain archived upstream at `https://doi.org/10.17632/7zf99hxxc9.1`.
+
+## Source Provenance
+- **Upstream dataset citation:** Duville, Mathilde Marie; Corona, Cesar; Ibarra, David; Alonso-Valerdi, Luz Maria (2023). *Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads: electroencephalographic and behavioural data* (Version 1). Mendeley Data, `https://doi.org/10.17632/7zf99hxxc9.1` (`DOI: 10.17632/7zf99hxxc9.1`, `CC-BY-4.0`).
+- **Associated publications:**
+  - Duville, M. M., Corona, C., Ibarra, D., & Alonso-Valerdi, L. M. (2023). *Autistic traits shape neuronal oscillations during emotion perception under attentional load modulation.* Scientific Reports, 13, 8396 (`https://doi.org/10.1038/s41598-023-35013-x`, `PMC10199905`).
+  - Duville et al. (2023). *Perception of task-irrelevant affective prosody by typically developed and diagnosed children with Autism Spectrum Disorder under attentional loads.* Data in Brief, 48, 109057 (`https://doi.org/10.1016/j.dib.2023.109057`).
+
+- **EEG-subset scope and attribution note:** Upstream Mendeley Data `doi:10.17632/7zf99hxxc9.1` (titled *Task-irrelevant affective prosody perception by children with high autistic traits under attentional loads: electroencephalographic and behavioural data*) bundles both electroencephalographic recordings (`.gdf`) and separate behavioural and clinical spreadsheets (`Age_Gender.xlsx`, `Handedness.xlsx`, and individual `PartXX_ASRS.xlsx` clinical assessment files). This NEMAR release distributes only the EEG subset: all 589 raw EEG recordings converted to BIDS BrainVision, their embedded OpenViBE stimulation event tables, and a compact demographic/handedness summary in `participants.tsv`; all original behavioural and clinical `.xlsx` spreadsheets remain upstream at `https://doi.org/10.17632/7zf99hxxc9.1`. DataCite metadata for `10.17632/7zf99hxxc9.1` lists `Mathilde Marie Duville` as the sole record creator, whereas Mendeley contributors and `dataset_description.json` `Authors` credit all four study authors (`Duville, Corona, Ibarra, Alonso-Valerdi`).
+
+## Acquisition and Conversion Details
+- **Recording hardware:** As described in Duville et al. (2023, `PMC10199905`), recordings were acquired using two EEG systems depending on participant group: (1) a 24-channel mBrainTrain Smarting mobi semi-dry system sampled at 500 Hz, and (2) a 32-channel g.tec g.USBamp GAMMAcap3 system sampled at 256 Hz (ground `AFz`, reference left earlobe). Each recording's exact sampling rate and channel count are preserved in its `*_eeg.json` and `*_channels.tsv` sidecars and summarized in `participants.tsv`.
+- **Format conversion:** Original OpenViBE GDF 1.25 recordings were converted via MNE-Python and `pybv` to BIDS BrainVision (`IEEE_FLOAT_32`, `.vhdr`/`.vmrk`/`.eeg`) with recording dates stripped (`meas_date=None`). All OpenViBE stimulation codes present in task `.gdf` event tables (16261 events total) are preserved verbatim in `*_events.tsv`.
+- **Demographics:** Participant age, sex, and Edinburgh Handedness Inventory laterality quotient/category were populated directly from the upstream `Age_Gender.xlsx` and `Handedness.xlsx` tables.
+
+## Ethics Approval
+From Duville et al. (2023, *Scientific Reports*, `PMC10199905`):
+> "This study was conducted according to the guidelines of the Declaration of Helsinki and approved on November 30th, 2021, by the Ethics Committee of the School of Medicine of Tecnologico de Monterrey (register number within the National Committee of Bioethics CONBIOETICA 19 CEI 011-2016-10-17) under the following number: P000409-autismoEEG2020-CEIC-CR004."
+
+Written informed consent was obtained from all children and one of their legal guardians.
+
+## Derivatives
+Automated signal-quality summaries generated by NeuralReport are stored in `derivatives/neuralreport/` (`summary.json`, `report.html`, `dataset_description.json`, `README.md`).
